@@ -1,0 +1,23 @@
+[package]
+name = "bidkingcalc-desktop"
+version = "1.0.0"
+description = "竞拍之王计算器桌面版（本机 OCR，不上传）"
+authors = ["bidkingcalc"]
+edition = "2021"
+
+[lib]
+name = "bidkingcalc_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+image = { version = "0.25", default-features = false, features = ["png"] }
+xcap = "0.0.14"

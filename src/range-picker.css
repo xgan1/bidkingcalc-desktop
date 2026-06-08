@@ -1,0 +1,68 @@
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent !important;
+  overflow: hidden;
+}
+
+.picker-root {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  cursor: crosshair;
+  user-select: none;
+}
+
+.picker-top {
+  position: fixed;
+  left: 50%;
+  top: 12px;
+  transform: translateX(-50%);
+  min-width: 560px;
+  max-width: 90vw;
+  background: rgba(18, 18, 22, 0.95);
+  border: 1px solid #4b5563;
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  z-index: 20;
+}
+
+.picker-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.picker-btn {
+  border: 1px solid #6b7280;
+  background: #111827;
+  color: #fff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.picker-btn--primary {
+  border-color: #863bff;
+  background: #863bff;
+}
+
+.picker-rect {
+  position: fixed;
+  border: 2px solid #863bff;
+  background: rgba(134, 59, 255, 0.15);
+  /* 不再用 9999px box-shadow 做"反向暗化"——4K 下每次 mousemove 都触发巨型重绘会卡死，
+     外部变暗的效果靠 .picker-root 自己的半透明黑遮罩+截屏背景已经够用了。 */
+  box-shadow: 0 0 12px rgba(134, 59, 255, 0.55);
+  pointer-events: none;
+}
+

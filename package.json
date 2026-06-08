@@ -1,0 +1,35 @@
+{
+  "name": "bidkingcalc-desktop",
+  "private": true,
+  "version": "1.0.0",
+  "description": "竞拍之王计算器桌面版：本机截屏+OCR，不上传数据",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "build:ocr": "powershell -ExecutionPolicy Bypass -File scripts/build-ocr-runtime.ps1",
+    "build:ocr:force": "powershell -ExecutionPolicy Bypass -File scripts/build-ocr-runtime.ps1 -Force",
+    "tauri:build:fast": "powershell -ExecutionPolicy Bypass -File scripts/ensure-ocr-dist.ps1 && tauri build",
+    "tauri:build:full": "npm run build:ocr && tauri build",
+    "tauri:build": "npm run tauri:build:full"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "^2",
+    "@tauri-apps/plugin-opener": "^2",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/node": "^24.12.2",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.3",
+    "vitest": "^4.1.6",
+    "vue-tsc": "^2.1.10"
+  }
+}

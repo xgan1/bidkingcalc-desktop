@@ -1,0 +1,63 @@
+[
+  {
+    "id": "case-01",
+    "image": "C:\\Users\\Tom\\.cursor\\projects\\e-proj-bitking\\assets\\c__Users_Tom_AppData_Roaming_Cursor_User_workspaceStorage_b354b40a99499da56c7fe65eabf7b422_images_bidkingcalc-capture-1779952065438-b198e50f-d9a8-4f00-91c9-493c6fef1100.png",
+    "facts": {
+      "totalItems": "42",
+      "wgAvg": "1.84",
+      "orangeAvg": "3.66",
+      "blueCount": "11",
+      "purpleAvgValue": "7588.14",
+      "purpleAvg": "2.64",
+      "wgSlots": "24"
+    }
+  },
+  {
+    "id": "case-02",
+    "image": "C:\\Users\\Tom\\.cursor\\projects\\e-proj-bitking\\assets\\c__Users_Tom_AppData_Roaming_Cursor_User_workspaceStorage_b354b40a99499da56c7fe65eabf7b422_images_bidkingcalc-capture-1779952664304-e2b77882-a82e-41c3-95a7-7aa5f73d1b26.png",
+    "facts": {
+      "collectionTotalGridSlots": "67",
+      "totalItems": "27",
+      "wgAvg": "1.6"
+    }
+  },
+  {
+    "id": "case-03",
+    "image": "C:\\Users\\Tom\\.cursor\\projects\\e-proj-bitking\\assets\\c__Users_Tom_AppData_Roaming_Cursor_User_workspaceStorage_b354b40a99499da56c7fe65eabf7b422_images_bidkingcalc-capture-1779952065438-1-71d5c05b-c461-4dd1-b297-d87991518899.png",
+    "facts": {
+      "totalItems": "42",
+      "wgAvg": "1.84",
+      "orangeAvg": "3.66",
+      "blueCount": "11",
+      "purpleAvgValue": "7588.14",
+      "purpleAvg": "2.64",
+      "wgSlots": "24"
+    }
+  },
+  {
+    "id": "case-04",
+    "image": "C:\\Users\\Tom\\.cursor\\projects\\e-proj-bitking\\assets\\c__Users_Tom_AppData_Roaming_Cursor_User_workspaceStorage_b354b40a99499da56c7fe65eabf7b422_images______2026-05-28_164618-9e90f649-0143-4a8a-8dfd-b609a37e0aba.png",
+    "facts": {
+      "totalItems": "33",
+      "wgAvg": "1.83",
+      "orangeAvg": "4.75",
+      "blueCount": "12",
+      "randomAvgValue": "14804.67",
+      "purpleAvg": "3",
+      "wgSlots": "11"
+    }
+  },
+  {
+    "id": "case-05",
+    "image": "C:\\Users\\Tom\\.cursor\\projects\\e-proj-bitking\\assets\\c__Users_Tom_AppData_Roaming_Cursor_User_workspaceStorage_b354b40a99499da56c7fe65eabf7b422_images______2026-05-28_161938-2e9bc496-966b-48cf-83f4-ed538e69f1a0.png",
+    "facts": {
+      "totalItems": "29",
+      "wgAvg": "2.88",
+      "orangeAvg": "1.75",
+      "blueCount": "7",
+      "goldFixedCount": "4",
+      "purpleAvg": "2.57",
+      "wgSlots": "26"
+    }
+  }
+]
